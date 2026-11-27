@@ -1,0 +1,34 @@
+# Competition datasets, submissions, and archives
+*.csv
+*.parquet
+*.zip
+*.tar
+*.gz
+*.7z
+*.pdf
+data/
+prelim/
+prelim_v3/
+prelim_v4/
+
+# Model weights, caches, and outputs
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+*.safetensors
+outputs*/
+catboost_info/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python / Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
