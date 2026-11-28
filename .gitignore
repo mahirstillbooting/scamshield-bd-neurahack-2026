@@ -1,4 +1,4 @@
-# Competition datasets, submissions, and archives
+# Competition large raw datasets, archives, and non-public docs
 *.csv
 *.parquet
 *.zip
@@ -11,6 +11,12 @@ prelim/
 prelim_v3/
 prelim_v4/
 
+# Allow small official sample, official problem statement PDF, and winning V4 deliverables
+!data/sample.csv
+!docs/NeuraHack_2026_Preliminary_Problem_Statement.pdf
+!versions/v4_final/submission.csv
+!versions/v4_final/.env
+
 # Model weights, caches, and outputs
 *.npy
 *.npz
@@ -21,7 +27,7 @@ prelim_v4/
 outputs*/
 catboost_info/
 
-# Environment & secrets
+# Environment & secrets (empty submission .env explicitly verified 0 bytes)
 .env
 .env.*
 !.env.example
