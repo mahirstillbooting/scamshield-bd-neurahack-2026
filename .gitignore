@@ -6,16 +6,10 @@
 *.gz
 *.7z
 *.pdf
-data/
+data/*
 prelim/
 prelim_v3/
 prelim_v4/
-
-# Allow small official sample, official problem statement PDF, and winning V4 deliverables
-!data/sample.csv
-!docs/NeuraHack_2026_Preliminary_Problem_Statement.pdf
-!versions/v4_final/submission.csv
-!versions/v4_final/.env
 
 # Model weights, caches, and outputs
 *.npy
@@ -27,10 +21,16 @@ prelim_v4/
 outputs*/
 catboost_info/
 
-# Environment & secrets (empty submission .env explicitly verified 0 bytes)
+# Environment & secrets
 .env
 .env.*
+
+# Explicitly tracked clean competition deliverables (empty .env = 0 bytes)
 !.env.example
+!data/sample.csv
+!docs/NeuraHack_2026_Preliminary_Problem_Statement.pdf
+!versions/v4_final/submission.csv
+!versions/v4_final/.env
 
 # Python / Jupyter artifacts
 __pycache__/
